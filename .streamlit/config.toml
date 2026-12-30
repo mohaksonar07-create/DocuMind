@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#0F766E"
+backgroundColor = "#F5F7F5"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#12343B"
+borderColor = "#E0E6E3"
+baseRadius = "6px"
+font = "'Instrument Sans':https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#12343B"
+secondaryBackgroundColor = "#1D4A52"
+textColor = "#E3F1EE"
+borderColor = "#2A5A62"
+
+[server]
+maxUploadSize = 20
+
+[client]
+toolbarMode = "minimal"
