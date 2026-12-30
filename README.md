@@ -99,4 +99,4 @@ Demo mode allows 5 documents per account (5 MB and 100 pages each), 10 AI reques
 OCR for scanned pages, Google sign-in, persistent cloud storage, jumping from a citation to its PDF page and better long-document summaries.
 
 ## Author
-Mohak Sonar, third-year B.Tech Computer Engineering student.
+Mohak Sonar.
